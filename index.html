@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Story, Unwritten</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page" id="main">
+      <h1 class="title">My Story, Unwritten</h1>
+
+      <div id="diaryBtnSlot" class="diary-btn-slot">
+        <button
+          type="button"
+          id="openDiary"
+          class="diary-btn"
+          aria-controls="diaryPanel"
+          aria-expanded="false"
+          aria-hidden="true"
+          tabindex="-1"
+        >
+          Open the Diary
+        </button>
+      </div>
+
+      <div
+        id="diaryPanel"
+        class="diary-panel"
+        role="region"
+        aria-labelledby="openDiary"
+        aria-hidden="true"
+      >
+        <div class="diary-panel__inner">
+          <article class="diary-text">
+            <time class="diary-date" datetime="1926-06-22">June 22, 1926</time>
+            <p class="diary-body">
+              Today is my sixth birthday. My parents gave me a set of brush, ink, paper, and an
+              inkstone. They hope I will grow up to be well educated and well mannered, and one day
+              take over the family estate and bring honor to our household.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1930-12-01">December 1, 1930</time>
+            <p class="diary-body">
+              Since I started school at six, I’ve had to go to the private school almost every day,
+              no matter the weather, except during the New Year and when we make offerings to our
+              ancestors.
+            </p>
+            <p class="diary-body">
+              It’s freezing today. I can’t help envying the tenant children on our land. They get
+              to sleep in until late morning, then head out to skate on the frozen river.
+            </p>
+            <fieldset class="diary-choices">
+              <legend class="diary-choices__legend">I must decide:</legend>
+              <div class="choice-stack">
+                <label class="choice-btn">
+                  <input
+                    type="radio"
+                    name="decision-1930-12-01"
+                    value="skating"
+                    class="choice-input"
+                  />
+                  <span class="choice-btn__text">Slip away from school and go skating with them</span>
+                </label>
+                <label class="choice-btn">
+                  <input
+                    type="radio"
+                    name="decision-1930-12-01"
+                    value="class"
+                    class="choice-input"
+                  />
+                  <span class="choice-btn__text">Go to class like I’m supposed to</span>
+                </label>
+              </div>
+            </fieldset>
+            <p id="decisionResult" class="decision-result" aria-live="polite"></p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1932-06-07">June 7, 1932</time>
+            <p class="diary-body">
+              The wheat is ripening again, and I’ve grown a lot taller this past year. Most
+              children my age are already helping in the fields, doing chores, and looking after
+              their younger siblings. I’m still able to go to school, and I’m starting to realize
+              that an education is a privilege.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1938-01-11">January 11, 1938</time>
+            <p class="diary-body">
+              Word is that the Japanese army is getting closer, and everyone has been on edge. Many
+              people have already fled the village. I’ve tried to persuade my parents to leave
+              Wenshang, but they can’t bear to abandon the land our ancestors worked so hard to buy.
+              So we keep putting off leaving, day after day.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1938-01-16">January 16, 1938</time>
+            <p class="diary-body">
+              With the government choosing not to resist, our troops have withdrawn completely, and
+              the Japanese army has entered Wenshang without anyone really standing in their way. To
+              prevent the kind of massacres that have happened elsewhere, my father and the other
+              elders, though deeply afraid, forced themselves to negotiate with them.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1938-04-25">April 25, 1938</time>
+            <p class="diary-body">
+              A few days ago, the Japanese came to my father and said they needed a Chinese
+              interpreter. They told him to find someone educated and send them over. Since then, he
+              hasn’t been able to sleep. If he fails to find someone, there is no telling how they might retaliate.
+            </p>
+            <fieldset class="diary-choices">
+              <legend class="diary-choices__legend">I have to decide:</legend>
+              <div class="choice-stack">
+                <label class="choice-btn">
+                  <input
+                    type="radio"
+                    name="decision-1938-04-25"
+                    value="go-myself"
+                    class="choice-input"
+                  />
+                  <span class="choice-btn__text">Ask my father to let me go</span>
+                </label>
+                <label class="choice-btn">
+                  <input
+                    type="radio"
+                    name="decision-1938-04-25"
+                    value="suggest-others"
+                    class="choice-input"
+                  />
+                  <span class="choice-btn__text">Suggest someone else to him</span>
+                </label>
+              </div>
+            </fieldset>
+            <p id="decisionResult19380425" class="decision-result" aria-live="polite"></p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1945-08-15">August 15, 1945</time>
+            <p class="diary-body">
+              The war is finally over. We’ve waited eight long years for this day. Before they
+              left, they gave me some money as payment for these past years. Perhaps, from today on,
+              they will return to being ordinary people again.
+            </p>
+            <p class="diary-body">
+              I hid the money deep in the back of a cabinet. I don’t want to see it, and I don’t
+              want to be reminded of those years of humiliation.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1946-02-14">February 14, 1946</time>
+            <p class="diary-body">
+              After the chaos of the war and the strain of the occupation, much of our family’s
+              wealth is gone. I’ve tried to steady myself and not let my parents down.
+            </p>
+            <p class="diary-body">
+              I followed their wishes and got married, but we are not well matched. We argue almost
+              every day. In the end, I’ve decided to divorce her. It may be the most defiant thing
+              I’ve ever done. Please forgive me for this unfilial choice.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1951-09-13">September 13, 1951</time>
+            <p class="diary-body">
+              A few years have passed, and I have married again. My wife comes from a poor family, but we share a deep bond. My eldest son was born in 1949, the same year the People’s Republic of China was founded. Today, my daughter was born as well.
+            </p>
+            <p class="diary-body">
+              To support the family, my wife and I opened a small cloth shop. We travel to Jinan to
+              buy goods and bring them back to sell in Wenshang. Business keeps us busy, and we have
+              little time to care for the children, so we have to leave them in the care of others.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1960-06-07">June 7, 1960</time>
+            <p class="diary-body">
+              It hasn’t rained for two years. The little grain people harvest is all turned in, and
+              what each family gets back is nowhere near enough to live on. Everyone is suffering
+              from constant hunger, and our family is no different. My wife and the children spend
+              their days digging for wild greens. Later, even the new leaves and tree bark are
+              eaten.
+            </p>
+            <p class="diary-body">
+              Our neighbors have it even worse. They sit by the well, and when hunger comes, they
+              drink water to fill their stomachs. Their bellies swell, but it is only water.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1960-11-01">December 1, 1960</time>
+            <p class="diary-body">
+              Today a neighbor came to our door. He hesitated for a long time before finally asking
+              if he could borrow some money. Otherwise, they won’t make it through the winter. I
+              felt torn. What we have is barely enough to get by, with nothing to spare.
+            </p>
+            <p class="diary-body">
+              By chance, my eyes fell on the money the Japanese left me when they withdrew, still
+              tucked away in the corner. I’ve never been able to bring myself to touch it.
+            </p>
+            <fieldset class="diary-choices">
+              <legend class="diary-choices__legend">I have to decide:</legend>
+              <div class="choice-stack">
+                <label class="choice-btn">
+                  <input
+                    type="radio"
+                    name="decision-1960-11-01"
+                    value="give-money"
+                    class="choice-input"
+                  />
+                  <span class="choice-btn__text">Give the money to my neighbor</span>
+                </label>
+                <label class="choice-btn">
+                  <input
+                    type="radio"
+                    name="decision-1960-11-01"
+                    value="leave-money"
+                    class="choice-input"
+                  />
+                  <span class="choice-btn__text">Leave it where it is and never use it</span>
+                </label>
+              </div>
+            </fieldset>
+            <p id="decisionResult19601101" class="decision-result" aria-live="polite"></p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1966-08-15">August 15, 1966</time>
+            <p class="diary-body">
+              A sweeping movement has begun. Overnight, teachers, merchants, and landlords have become targets of attack.
+            </p>
+            <p class="diary-body">
+              At first, our family was protected by the good name we had built over the
+              years. But the neighbor who once borrowed money from me reported me. He called me the
+              son of a landlord, a traitor to the people, and even brought out the money I had given
+              him as evidence.
+            </p>
+            <p class="diary-body">
+              I soon became a target for public shaming. During the day, I was made to wear a
+              tall hat and paraded through the streets. At night, I was sent to clean the cowshed.
+              Any delay would bring beatings.
+            </p>
+            <p class="diary-body">
+              The only small comfort is that, because my wife comes from a poor family, she and the
+              children have not been targeted. When I was beaten, my eldest daughter would stand in front of me, loudly reciting from the Little Red Book. Sometimes,
+              it made them hesitate.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1976-10-24">October 24, 1976</time>
+            <p class="diary-body">
+              The movement has finally ended. I can hardly believe I lived through these ten years. Every morning when I woke up, I felt afraid of the day ahead—pain in both body and mind.
+            </p>
+            <p class="diary-body">
+              Because I was not allowed to work, there were times when we were so poor we had to beg just to live. Even so, my wife and I kept going and raised our eight children.
+            </p>
+            <p class="diary-body">
+              We kept telling ourselves that as long as we were still alive, there was hope.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="1990-05-01">May 1, 1990</time>
+            <p class="diary-body">
+              I am getting old, but my children are finding their own way. With the changes of
+              recent years, my third son has become a coal trader, my fourth son is the first
+              college student in Wenshang, my youngest daughter runs a busy restaurant, and my
+              youngest son has built a long-distance freight team. When he comes back, he plans to
+              use his savings to start a construction crew.
+            </p>
+            <p class="diary-body">
+              We have not forgotten what we went through, but we no longer speak of the past. The
+              shame is not easy to forget. Even now, I do not want to talk about it with anyone.
+            </p>
+          </article>
+
+          <article class="diary-text">
+            <time class="diary-date" datetime="2006-06-06">June 6, 2006</time>
+            <p class="diary-body">
+              Today was another quiet day, and I have come to know how precious that quiet is. Last
+              night, I had a dream. It brought back many memories of my father and mother, my
+              childhood friends, my wife, my children, and my grandchildren.
+            </p>
+            <p class="diary-body">
+              It has been a long life, and a good one. As long as we are still alive, there is
+              always hope.
+            </p>
+          </article>
+
+          <article class="diary-text memorial-block">
+            <p class="diary-body">
+              In memory of my great-grandfather, Jingong Liu (June 22, 1920 – June 6, 2006). His
+              story deserves to be told, and the resilience and strength he showed continue to
+              inspire his descendants.
+            </p>
+            <img
+              class="memorial-photo"
+              src="WechatIMG5492.jpg"
+              alt="Portrait of Jingong Liu"
+              loading="lazy"
+            />
+          </article>
+        </div>
+      </div>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
